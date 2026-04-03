@@ -1,0 +1,102 @@
+/* Full page center */
+.detail-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #eef2f3, #dfe9f3);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Card */
+.detail-card {
+  width: 380px;
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 25px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  animation: fadeIn 0.5s ease-in-out;
+  transition: 0.3s;
+}
+
+/* Hover effect */
+.detail-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Flag */
+.detail-flag {
+  width: 120px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Heading */
+h2 {
+  margin: 10px 0;
+  color: #2c3e50;
+}
+
+/* Text */
+.detail-card p {
+  margin: 6px 0;
+  color: #444;
+  font-size: 15px;
+}
+
+/* Bold labels */
+.detail-card b {
+  color: #222;
+}
+
+/* Divider */
+hr {
+  margin: 18px 0;
+  border: none;
+  border-top: 1px solid #eee;
+}
+
+/* Weather section */
+h3 {
+  color: #0077b6;
+  margin-bottom: 8px;
+}
+
+/* Loading text */
+.loading {
+  color: #888;
+  font-style: italic;
+}
+
+/* Back button (BOTTOM FULL WIDTH) */
+.back-btn {
+  margin-top: 20px;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: #0077b6;
+  color: white;
+  cursor: pointer;
+  font-size: 15px;
+  width: 100%;
+  transition: 0.3s;
+}
+
+/* Button hover */
+.back-btn:hover {
+  background: #023e8a;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
